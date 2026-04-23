@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Top Film Must Watch</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; background-color: #0b0b0b; color: white; margin: 0; padding: 20px; }
+        .container { max-width: 1300px; margin: auto; }
+        
+        h1 { 
+            text-align: center; 
+            color: #ffffff; 
+            font-size: 50px; 
+            letter-spacing: 5px; 
+            text-transform: uppercase; 
+            margin-top: 40px;
+            margin-bottom: 50px; 
+            text-shadow: 0 0 10px #e50914, 0 0 20px #e50914; 
+        }
+        
+        .movie-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 30px; }
+        
+        .movie-card { background: #1f1f1f; border-radius: 15px; overflow: hidden; position: relative; transition: 0.4s; text-align: center; padding-bottom: 10px; border: 1px solid #333; }
+        .movie-card:hover { transform: scale(1.05); border-color: #e50914; box-shadow: 0px 0px 20px rgba(229, 9, 20, 0.4); }
+        
+        .poster { width: 100%; height: 350px; object-fit: cover; }
+        
+        .movie-info {
+            position: absolute; top: 0; left: 0; width: 100%; height: 350px;
+            background: rgba(0, 0, 0, 0.9); color: #ddd;
+            display: flex; flex-direction: column; justify-content: center;
+            padding: 20px; box-sizing: border-box; opacity: 0; transition: 0.5s; font-size: 13px;
+        }
+        .movie-card:hover .movie-info { opacity: 1; }
+        .movie-info p { margin: 5px 0; line-height: 1.4; }
+        .movie-info b { color: #e50914; }
+        
+        h3 { margin: 15px 5px 5px; font-size: 17px; height: 40px; overflow: hidden; color: #fff; }
+        .genre { font-size: 12px; color: #888; margin-bottom: 5px; }
+        .rating { color: #ffbd00; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎬 TOP FILM</h1>
+
+    <div class="movie-grid">
+        <!-- PHIM 1 -->
+        <div class="movie-card">
+            <img class="poster" src="https://upload.wikimedia.org/wikipedia/vi/2/2d/Avengers_Endgame_bia_teaser.jpg" alt="Avengers">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2019</p>
+                <p><b>Diễn viên:</b> Robert Downey Jr., Chris Evans</p>
+                <p>Trận chiến cuối cùng để cứu lấy vũ trụ khỏi Thanos.</p>
+            </div>
+            <h3>Avengers: Endgame</h3>
+            <p class="genre">Hành động, Viễn tưởng</p>
+            <p class="rating">⭐ 8.4</p>
+        </div>
+
+        <!-- PHIM 2 -->
+        <div class="movie-card">
+            <img class="poster" src="https://images-na.ssl-images-amazon.com/images/I/71q1TyEFjpL.jpg" alt="Spider-Man">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2023</p>
+                <p><b>Diễn viên:</b> Shameik Moore, Hailee Steinfeld</p>
+                <p>Miles Morales hành trình qua các vũ trụ Người Nhện.</p>
+            </div>
+            <h3>Spider-Man: Spider-Verse</h3>
+            <p class="genre">Hoạt hình, Phiêu lưu</p>
+            <p class="rating">⭐ 8.6</p>
+        </div>
+
+        <!-- PHIM 3 -->
+        <div class="movie-card">
+            <img class="poster" src="https://mythicwall.com/cdn/shop/files/Interstellar_2BMovie_2B_2Bposter_2BPrint_2BWall_2BArt_2BPoster_2B1-W0pfS_1024x1024.jpg?v=1762442294" alt="Interstellar">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2014</p>
+                <p><b>Diễn viên:</b> Matthew McConaughey, Anne Hathaway</p>
+                <p>Chuyến du hành xuyên lỗ đen tìm hành tinh mới cho nhân loại.</p>
+            </div>
+            <h3>Interstellar</h3>
+            <p class="genre">Khoa học viễn tưởng</p>
+            <p class="rating">⭐ 8.7</p>
+        </div>
+
+        <!-- PHIM 4 -->
+        <div class="movie-card">
+            <img class="poster" src="https://upload.wikimedia.org/wikipedia/vi/0/00/%C3%81p_ph%C3%ADch_phim_Th%C3%A1m_t%E1%BB%AD_l%E1%BB%ABng_danh_Conan_th%E1%BB%A9_20.jpg" alt="Conan">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2016 (Movie 20)</p>
+                <p><b>Diễn viên:</b> Minami Takayama, Wakana Yamazaki</p>
+                <p>Thám tử nhí phá giải những âm mưu tàn khốc nhất.</p>
+            </div>
+            <h3>Thám Tử Lừng Danh Conan</h3>
+            <p class="genre">Trinh thám, Anime</p>
+            <p class="rating">⭐ 8.2</p>
+        </div>
+
+        <!-- PHIM 5 -->
+        <div class="movie-card">
+            <img class="poster" src="https://kenh14cdn.com/Images/Uploaded/Share/2011/01/30/110120Cineharrypotterdeathlyhallows-162.jpg" alt="Harry Potter">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2011</p>
+                <p><b>Diễn viên:</b> Daniel Radcliffe, Emma Watson</p>
+                <p>Cuộc đối đầu định mệnh giữa Harry và Voldemort.</p>
+            </div>
+            <h3>Harry Potter</h3>
+            <p class="genre">Phép thuật, Phiêu lưu</p>
+            <p class="rating">⭐ 8.1</p>
+        </div>
+
+        <!-- PHIM 6 -->
+        <div class="movie-card">
+            <img class="poster" src="https://iguov8nhvyobj.vcdn.cloud/media/catalog/product/cache/1/image/c5f0a1eff4c394a251036189ccddaacd/7/0/700x1000_.jpg" alt="Transformers">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2023</p>
+                <p><b>Diễn viên:</b> Anthony Ramos, Dominique Fishback</p>
+                <p>Sự trỗi dậy của các Quái thú biến hình đại chiến.</p>
+            </div>
+            <h3>Transformers</h3>
+            <p class="genre">Hành động, Robot</p>
+            <p class="rating">⭐ 7.5</p>
+        </div>
+
+        <!-- PHIM 7 -->
+        <div class="movie-card">
+            <img class="poster" src="https://upload.wikimedia.org/wikipedia/vi/5/54/Avatar_The_Way_of_Water_poster.jpg" alt="Avatar">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2022</p>
+                <p><b>Diễn viên:</b> Sam Worthington, Zoe Saldana</p>
+                <p>Jake Sully bảo vệ bộ tộc dưới lòng đại dương xanh thẳm.</p>
+            </div>
+            <h3>Avatar: The Way of Water</h3>
+            <p class="genre">Hành động, Kỳ ảo</p>
+            <p class="rating">⭐ 7.6</p>
+        </div>
+
+        <!-- PHIM 8 -->
+        <div class="movie-card">
+            <img class="poster" src="https://preview.redd.it/john-wick-ch-4-poster-v0-gn8tocf45sra1.jpg?auto=webp&s=f5d7b38283e4464371ae4abce81c0226200107e2" alt="John Wick">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2023</p>
+                <p><b>Diễn viên:</b> Keanu Reeves, Donnie Yen</p>
+                <p>Sát thủ huyền thoại tìm cách tiêu diệt tổ chức High Table.</p>
+            </div>
+            <h3>John Wick: Chapter 4</h3>
+            <p class="genre">Hành động, Kịch tính</p>
+            <p class="rating">⭐ 7.7</p>
+        </div>
+
+        <!-- PHIM 9 -->
+        <div class="movie-card">
+            <img class="poster" src="https://upload.wikimedia.org/wikipedia/vi/6/60/Stand_by_Me_Doraemon_vn_poster.jpg" alt="Doraemon">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2014</p>
+                <p><b>Sản xuất:</b> Fujiko F. Fujio</p>
+                <p>Câu chuyện xúc động về chú mèo máy đến từ tương lai.</p>
+            </div>
+            <h3>Doraemon: Stand By Me</h3>
+            <p class="genre">Hoạt hình, Gia đình</p>
+            <p class="rating">⭐ 8.0</p>
+        </div>
+
+        <!-- PHIM 10 -->
+        <div class="movie-card">
+            <img class="poster" src="https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_FMjpg_UX1000_.jpg" alt="The Dark Knight">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2008</p>
+                <p><b>Diễn viên:</b> Christian Bale, Heath Ledger</p>
+                <p>Cuộc chiến cân não giữa Batman và gã hề điên loạn Joker.</p>
+            </div>
+            <h3>The Dark Knight</h3>
+            <p class="genre">Hành động, Tội phạm</p>
+            <p class="rating">⭐ 9.0</p>
+        </div>
+
+        <!-- PHIM 11 -->
+        <div class="movie-card">
+            <img class="poster" src="https://upload.wikimedia.org/wikipedia/vi/2/22/Fast_X_VN_poster.jpg" alt="Fast & Furious">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2023</p>
+                <p><b>Diễn viên:</b> Vin Diesel, Jason Momoa</p>
+                <p>Dom Toretto bảo vệ gia đình trước kẻ thù độc ác nhất.</p>
+            </div>
+            <h3>Fast & Furious X</h3>
+            <p class="genre">Hành động, Tốc độ</p>
+            <p class="rating">⭐ 6.0</p>
+        </div>
+
+        <!-- PHIM 12 -->
+        <div class="movie-card">
+            <img class="poster" src="https://www.originalfilmart.com/cdn/shop/files/inception_2010_advance_original_film_art_f4801a23-edb3-4db0-b382-1e2aec1dc927_5000x.jpg?v=1715962948" alt="Inception">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2010</p>
+                <p><b>Diễn viên:</b> Leonardo DiCaprio</p>
+                <p>Nhiệm vụ xâm nhập vào tiềm thức để đánh cắp bí mật ý tưởng.</p>
+            </div>
+            <h3>Inception</h3>
+            <p class="genre">Hành động, Hack não</p>
+            <p class="rating">⭐ 8.8</p>
+        </div>
+
+        <!-- PHIM 13 -->
+        <div class="movie-card">
+            <img class="poster" src="https://m.media-amazon.com/images/I/61+MCJ3uJ3L._AC_UF894,1000_QL80_.jpg" alt="How to Train Your Dragon">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2010</p>
+                <p><b>Nhân vật:</b> Hiccup & Toothless</p>
+                <p>Tình bạn gắn bó giữa cậu bé Viking và chú rồng Night Fury.</p>
+            </div>
+            <h3>Bí Kíp Luyện Rồng</h3>
+            <p class="genre">Hoạt hình, Phiêu lưu</p>
+            <p class="rating">⭐ 8.1</p>
+        </div>
+
+        <!-- PHIM 14 -->
+        <div class="movie-card">
+            <img class="poster" src="https://upload.wikimedia.org/wikipedia/vi/0/01/Poster_Your_Name_H%C3%A0n_Qu%E1%BB%91c_ch%C3%A0o_m%E1%BB%ABng_3_tri%E1%BB%87u_l%C6%B0%E1%BB%A3t_xem.jpg" alt="Your Name">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2016</p>
+                <p><b>Đạo diễn:</b> Makoto Shinkai</p>
+                <p>Sự hoán đổi thân xác kỳ diệu qua không gian và thời gian.</p>
+            </div>
+            <h3>Your Name</h3>
+            <p class="genre">Anime, Lãng mạn</p>
+            <p class="rating">⭐ 8.4</p>
+        </div>
+
+        <!-- PHIM 15 -->
+        <div class="movie-card">
+            <img class="poster" src="https://files.ekmcdn.com/allwallpapers/images/jurassic-world-movie-poster-61x91.5cm-37923-1-p.jpg" alt="Jurassic World">
+            <div class="movie-info">
+                <p><b>Năm:</b> 2018</p>
+                <p><b>Diễn viên:</b> Chris Pratt, Bryce Dallas Howard</p>
+                <p>Giải cứu những loài khủng long cổ đại khỏi thảm họa núi lửa.</p>
+            </div>
+            <h3>Jurassic World</h3>
+            <p class="genre">Hành động, Phiêu lưu</p>
+            <p class="rating">⭐ 7.0</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
